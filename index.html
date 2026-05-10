@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)file:///D:/Users/Administrator/Desktop/myweb/li1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Acorn - eCommerce Growth</title>
+    <link rel="stylesheet" href="./li1_files/case-单位.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f50000;
+        }
+        
+        .hero {
+            background-color: #3498db;
+            height: 100vh;
+            display: flex;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .sidebar {
+            width: 250px;
+            background-color: white;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .logo {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .logo img {
+            width: 80px;
+            height: auto;
+        }
+        
+        .logo h1 {
+            font-size: 2rem;
+            color: #333;
+            margin-top: 10px;
+        }
+        
+        .logo h1 span {
+            color: #ff00b3;
+        }
+        
+        .nav-links {
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-bottom: 20px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #666;
+            font-size: 1.6rem;
+            display: block;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #3498db;
+        }
+        
+        .nav-links .active {
+            color: #3498db;
+            font-weight: bold;
+        }
+        
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 100px;
+            position: relative;
+        }
+        
+        .main-content h2 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 60px;
+        }
+        
+        .step {
+            padding: 15px 30px;
+            border: 2px solid white;
+            color: white;
+            font-size: 1.8rem;
+            margin: 0 10px;
+            position: relative;
+        }
+        
+        .step.active {
+            background-color: #8b4513;
+            border-color: #8b4513;
+        }
+        
+        .step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 2px;
+            background-color: white;
+        }
+        
+        .step.active::before {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 15px solid transparent;
+            border-right: 15px solid transparent;
+            border-top: 15px solid #8b4513;
+        }
+        
+        .city-illustration {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            max-width: 800px;
+            height: auto;
+        }
+        
+        .cloud {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            opacity: 0.8;
+        }
+        
+        .cloud-1 {
+            width: 100px;
+            height: 60px;
+            top: 11%;
+            left: 32%;
+        }
+        
+        .cloud-2 {
+            width: 120px;
+            height: 70px;
+            top: 15%;
+            right: 25%;
+        }
+        
+        .cloud-3 {
+            width: 80px;
+            height: 50px;
+            top: 25%;
+            right: 35%;
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                width: 100%;
+                padding: 20px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            .logo {
+                margin-bottom: 0;
+            }
+            
+            .nav-links {
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin-bottom: 0;
+                margin-left: 20px;
+            }
+            
+            .main-content {
+                padding: 0 20px;
+                text-align: center;
+            }
+            
+            .steps {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .step {
+                margin: 10px 0;
+            }
+            
+            .step:not(:last-child)::after {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+        
+        <div class="sidebar">
+            <div class="logo">
+                <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M40 10C30 10 15 20 15 35C15 50 30 60 40 60C50 60 65 50 65 35C65 20 50 10 40 10Z" fill="#3498db"></path>
+                    <path d="M40 15C45 15 55 20 55 35C55 50 45 55 40 55C35 55 25 50 25 35C25 20 35 15 40 15Z" fill="#2980b9"></path>
+                    <path d="M40 20C43 20 48 22 48 35C48 48 43 50 40 50C37 50 32 48 32 35C32 22 37 20 40 20Z" fill="#1f618d"></path>
+                </svg>
+                <h1>blue<span>acorn</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="file:///D:/Users/Administrator/Desktop/myweb/li1.html#">建筑</a></li>
+                <li><a href="file:///D:/Users/Administrator/Desktop/myweb/li1.html#" class="active">Attract</a></li>
+                <li><a href="file:///D:/Users/Administrator/Desktop/myweb/li1.html#">Optimize</a></li>
+                <li><a href="file:///D:/Users/Administrator/Desktop/myweb/li1.html#">Blogs</a></li>
+                <li><a href="file:///D:/Users/Administrator/Desktop/myweb/li1.html#">Clients</a></li>
+                <li><a href="file:///D:/Users/Administrator/Desktop/myweb/li1.html#">About Us</a></li>
+            </ul>
+        </div>
+        
+        <div class="main-content">
+            <h2>We Drive eCommerce Growth for Retailers &amp; Brands</h2>
+            
+            <div class="steps">
+                <div class="step">Attract</div>
+                <div class="step active">Build</div>
+                <div class="step">Optimize</div>
+            </div>
+            
+            <div class="city-illustration">
+                <svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Ground -->
+                    <rect x="0" y="250" width="800" height="150" fill="#82E0AA"></rect>
+                    
+                    <!-- Roads -->
+                    <path d="M0 320 H800" stroke="#707B7C" stroke-width="40"></path>
+                    <path d="M400 250 V400" stroke="#707B7C" stroke-width="40"></path>
+                    <path d="M200 320 L400 250" stroke="#707B7C" stroke-width="40"></path>
+                    <path d="M600 320 L400 250" stroke="#707B7C" stroke-width="40"></path>
+                    <path d="M200 320 L400 400" stroke="#707B7C" stroke-width="40"></path>
+                    <path d="M600 320 L400 400" stroke="#707B7C" stroke-width="40"></path>
+                    
+                    <!-- Building 1 -->
+                    <rect x="100" y="150" width="80" height="100" fill="#3498db"></rect>
+                    <rect x="120" y="170" width="40" height="80" fill="#2980b9"></rect>
+                    
+                    <!-- Building 2 -->
+                    <rect x="500" y="180" width="100" height="70" fill="#E67E22"></rect>
+                    <rect x="520" y="190" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="550" y="190" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="580" y="190" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="520" y="210" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="550" y="210" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="580" y="210" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="520" y="230" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="550" y="230" width="20" height="10" fill="#D35400"></rect>
+                    <rect x="580" y="230" width="20" height="10" fill="#D35400"></rect>
+                    
+                    <!-- Building 3 -->
+                    <path d="M350 100 L400 50 L450 100 L450 250 L350 250 Z" fill="#95A5A6"></path>
+                    <path d="M370 120 L390 100 L410 120 L430 100 L430 230 L370 230 Z" fill="#7F8C8D"></path>
+                    
+                    <!-- Building 4 -->
+                    <ellipse cx="650" cy="220" rx="50" ry="30" fill="#F1C40F"></ellipse>
+                    <ellipse cx="650" cy="200" rx="40" ry="20" fill="#F39C12"></ellipse>
+                    
+                    <!-- Crane -->
+                    <rect x="390" y="50" width="10" height="100" fill="#707B7C"></rect>
+                    <line x1="395" y1="50" x2="450" y2="80" stroke="#707B7C" stroke-width="5"></line>
+                    <circle cx="450" cy="80" r="10" fill="#E74C3C"></circle>
+                    
+                    <!-- Trees -->
+                    <circle cx="520" cy="230" r="20" fill="#27AE60"></circle>
+                    <rect x="515" y="230" width="10" height="20" fill="#8B4513"></rect>
+                    <circle cx="620" cy="280" r="25" fill="#27AE60"></circle>
+                    <rect x="615" y="280" width="10" height="20" fill="#8B4513"></rect>
+                    
+                    <!-- Pond -->
+                    <ellipse cx="680" cy="300" rx="40" ry="20" fill="#3498db"></ellipse>
+                    
+                    <!-- Antenna -->
+                    <rect x="250" y="180" width="5" height="50" fill="#707B7C"></rect>
+                    <circle cx="252.5" cy="180" r="10" fill="#E74C3C"></circle>
+                    <line x1="252.5" y1="170" x2="252.5" y2="150" stroke="#707B7C" stroke-width="2"></line>
+                    <line x1="242.5" y1="160" x2="262.5" y2="160" stroke="#707B7C" stroke-width="2"></line>
+                    <line x1="245" y1="155" x2="260" y2="165" stroke="#707B7C" stroke-width="2"></line>
+                    <line x1="245" y1="165" x2="260" y2="155" stroke="#707B7C" stroke-width="2"></line>
+                    
+                    <!-- Construction Site -->
+                    <rect x="700" y="320" width="50" height="30" fill="#8B4513"></rect>
+                    <rect x="715" y="310" width="20" height="10" fill="#E74C3C"></rect>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+</body></html>
